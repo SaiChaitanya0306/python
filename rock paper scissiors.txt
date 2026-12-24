@@ -1,0 +1,25 @@
+import random
+# number = random.randint(1, 10)
+# guess = int(input("Guess a number between 1 and 10: "))
+# if guess == number:
+#     print("Correct! The number was:", number)
+# else:
+#     print("Wrong! The number was:", number)
+
+##### USING RANDOM METHOD FOR ROCK PAPER SCISSORS ######
+# import random
+# options=["rock","paper","scissors"]
+# computer=random.choice(options)
+# user=input("choose rock,paper or scissors:").lower()
+# print("computer choice:",computer)
+# print("you choice:",user)
+# if user == computer:
+#     print("its a tie!")
+# elif user == "rock" and computer == "scissors":
+#     print("you win!")
+# elif user == "paper" and computer =="rock":
+#     print("you win")
+# elif user in options:
+#     print("computer win")
+# else:
+#     print("Invalid choice")
